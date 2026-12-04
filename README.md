@@ -92,8 +92,7 @@ The LUT stores `N × N × N` spectra, one per node of a grid over gamma-encoded 
 
 ```bash
 pip install pyinstaller
-pyinstaller --onefile --windowed --name OrthoLab \
-    --collect-all tkinterdnd2 --collect-all rawpy ortho_lab.py
+pyinstaller ortho_lab.spec
 ```
 
 The colorimetric tables (CIE 1931 2° observer, D65, D50 and A illuminants, sRGB matrix) are embedded in the script, so no extra data files are needed. The spectral cache is created in the user profile on first run.

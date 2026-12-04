@@ -11,7 +11,7 @@ is just a matrix-vector product, so the sliders are (almost) real time.
 
 Requirements:  pip install numpy scipy rawpy pillow tkinterdnd2
                (tkinterdnd2 is optional: without it, use the Open button.)
-Build exe:     pyinstaller --onefile --windowed --name OrthoLab --collect-all tkinterdnd2 --collect-all rawpy ortho_lab.py
+Build exe:     pyinstaller ortho_lab.spec
 Run:           python ortho_lab.py [file.ARW] [--lang en|it] [--N 17]
 """
 import os, json, queue, threading, argparse, time
