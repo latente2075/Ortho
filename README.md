@@ -2,12 +2,12 @@
 
 **Orthochromatic film emulation from RAW files, driven by the film's real spectral response.**
 
+
 Most "orthochromatic" black-and-white conversions just drop the red channel and weigh blue over green. Ortho Lab goes one step further: it estimates a plausible spectrum for every pixel, integrates it against a spectral sensitivity curve, and runs the result through a characteristic (H&D) curve. The mix of channels is still there, as a reference branch, so you can compare the two approaches side by side and blend them.
 
-<!-- Add screenshots here, e.g.
-![Ortho Lab window](docs/screenshot.png)
-![Original | Result split](docs/split.png)
--->
+
+![Ortho Lab window](ortho_lab.png)
+
 
 ## Why not just a channel mixer?
 
