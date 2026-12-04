@@ -138,4 +138,4 @@ Please read these before trusting the output as "what real film would do".
 
 ## License
 
-Add your license here (for example MIT).
+CC0 1.0 Universal
